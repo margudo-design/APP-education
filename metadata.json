@@ -1,0 +1,5 @@
+{
+  "name": "El rincón del lector",
+  "description": "Una aplicación que utiliza la IA de Gemini para recomendarte un libro basado en tus gustos y estado de ánimo, y te proporciona un enlace para comprarlo.",
+  "requestFramePermissions": []
+}
